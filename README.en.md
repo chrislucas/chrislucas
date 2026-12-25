@@ -37,12 +37,12 @@ I've been an **Android developer for over 9 years**, based in São Paulo 🇧�
 
 ## 💼 Experience
 
-| Company | Role | Highlights |
-|---|---|---|
-| **C6 Bank** | Android Tech Engineer | Onboarding and registration journeys, pending-document forms, C6 Benefícios |
-| **Mercado Livre** | Software Developer | Supermarket (MOQ, free-shipping bar), prescription pharmacy (MX, CL, AR), refurbished items, APIs in Java/Go |
-| **Itaú** | Software Developer | Modular Itaú PJ app, collaborative code review process, static analysis in Gradle |
-| **Icomon** | Android Developer | Internal apps for HR and field technicians, releases and monitoring with Crashlytics |
+| Company | Period | Role | Highlights |
+|---|---|---|---|
+| **C6 Bank** | 2026 – present | Android Tech Engineer | Onboarding and registration journeys, pending-document forms, C6 Benefícios |
+| **Mercado Livre** | 2021 – 2026 | Software Developer | Supermarket (MOQ, free-shipping bar), prescription pharmacy (MX, CL, AR), refurbished items, APIs in Java/Go |
+| **Itaú** | 2019 – 2021 | Software Developer | Modular Itaú PJ app, collaborative code review process, static analysis in Gradle |
+| **Icomon** | 2017 – 2019 | Android Developer | Internal apps for HR and field technicians, releases and monitoring with Crashlytics |
 
 ## 🧰 Tech Stack
 

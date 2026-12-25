@@ -37,12 +37,12 @@ Sou desenvolvedor **Android há mais de 9 anos**, de São Paulo 🇧🇷. Passei
 
 ## 💼 Trajetória
 
-| Empresa | Papel | Destaques |
-|---|---|---|
-| **C6 Bank** | Tech Engineer Android | Jornadas de onboarding e cadastro, formulários de pendências, C6 Benefícios |
-| **Mercado Livre** | Software Developer | Supermercado (MOQ, barra de frete grátis), Farmácia com receitas (MX, CL, AR), itens recondicionados, APIs em Java/Go |
-| **Itaú** | Software Developer | App Itaú PJ modular, processo de code review colaborativo, análise estática no Gradle |
-| **Icomon** | Android Developer | Apps internos para RH e técnicos de campo, publicação e monitoramento com Crashlytics |
+| Empresa | Período | Papel | Destaques |
+|---|---|---|---|
+| **C6 Bank** | 2026 – atual | Tech Engineer Android | Jornadas de onboarding e cadastro, formulários de pendências, C6 Benefícios |
+| **Mercado Livre** | 2021 – 2026 | Software Developer | Supermercado (MOQ, barra de frete grátis), Farmácia com receitas (MX, CL, AR), itens recondicionados, APIs em Java/Go |
+| **Itaú** | 2019 – 2021 | Software Developer | App Itaú PJ modular, processo de code review colaborativo, análise estática no Gradle |
+| **Icomon** | 2017 – 2019 | Android Developer | Apps internos para RH e técnicos de campo, publicação e monitoramento com Crashlytics |
 
 ## 🧰 Tech Stack
 
